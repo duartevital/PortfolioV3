@@ -58,6 +58,8 @@ export default defineConfig({
       // environment, never this default.
       ADMIN_PASSWORD_HASH: envField.string({ context: 'server', access: 'secret', default: '' }),
       SESSION_SECRET: envField.string({ context: 'server', access: 'secret', default: '' }),
+      CF_ACCESS_TEAM_DOMAIN: envField.string({ context: 'server', access: 'secret', default: '' }),
+      CF_ACCESS_AUD: envField.string({ context: 'server', access: 'secret', default: '' }),
       PUBLIC_SITE_URL: envField.string({ context: 'client', access: 'public', default: 'http://localhost:4321' }),
     },
   },
